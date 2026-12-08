@@ -1,6 +1,6 @@
 [project]
 name = "retrpy"
-version = "0.1.0"
+version = "0.1.1"
 description = "Retry and fallback as plans of attempts, composed with * and +."
 readme = "README.md"
 authors = [
