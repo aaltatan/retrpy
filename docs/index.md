@@ -1,3 +1,7 @@
+---
+title: Retry with backoff and fallback in Python
+---
+
 # retrpy
 
 **Retry and fallback as plans of attempts, composed with ordinary Python operators.**
