@@ -1,5 +1,7 @@
 # retrpy
 
+![retrpy banner](https://raw.githubusercontent.com/aaltatan/retrpy/main/.github/social-preview.png)
+
 **Documentation: <https://aaltatan.github.io/retrpy/>**
 
 Retry and fallback as **plans of attempts**, composed with ordinary Python operators.
